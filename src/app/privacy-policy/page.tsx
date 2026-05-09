@@ -40,7 +40,7 @@ export default function PrivacyPolicyPage() {
       {/* Header / Hero */}
       <header className="mx-auto w-full max-w-3xl px-5 pt-14 pb-10 sm:px-8 sm:pt-20 sm:pb-12">
         <div className="flex items-center gap-3">
-          <Mandala className="h-9 w-9 text-saffron" />
+          <img src="/logo.png" alt="ParamSukh Gurukool" className="h-12 w-12 object-contain" />
           <span className="text-sm font-medium tracking-[0.22em] text-saffron-deep uppercase">
             ParamSukh Gurukool
           </span>

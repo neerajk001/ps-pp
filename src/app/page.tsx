@@ -45,7 +45,7 @@ export default function Home() {
       {/* Top nav */}
       <nav className="mx-auto flex w-full max-w-6xl items-center justify-between px-5 pt-6 sm:px-8 sm:pt-8">
         <div className="flex items-center gap-3">
-          <Mandala className="h-8 w-8 text-saffron" />
+          <img src="/logo.png" alt="ParamSukh Gurukool" className="h-10 w-10 object-contain" />
           <span className="font-serif text-lg font-semibold tracking-tight text-foreground">
             ParamSukh Gurukool
           </span>
@@ -154,7 +154,7 @@ export default function Home() {
       <footer className="border-t border-border">
         <div className="mx-auto flex w-full max-w-6xl flex-col items-center justify-between gap-4 px-5 py-8 text-sm text-muted-foreground sm:flex-row sm:px-8">
           <div className="flex items-center gap-2">
-            <Mandala className="h-5 w-5 text-saffron" />
+            <img src="/logo.png" alt="ParamSukh Gurukool" className="h-6 w-6 object-contain" />
             <span>
               © {new Date().getFullYear()} ParamSukh Gurukool. All rights
               reserved.
